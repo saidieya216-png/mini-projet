@@ -1,22 +1,25 @@
 
 
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ma bibliothèque - Nouveautés</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header class="entete">
-        <h1>Les nouveautés de notre bibliothèque</h1>
+    <header class="text-center p-4">
+        <h1 class="mb-3">Les nouveautés de notre bibliothèque</h1>
         <p>Découvrez nos derniers livres disponibles</p>
     </header>
 
-    <nav class="navigation">
+    <nav class="d-flex flex-wrap justify-content-center gap-3 p-3">
         <a href="index.html">Accueil</a>
         <a href="livres.html">Livres</a>
         <a href="categories.html">Catégories</a>
@@ -25,59 +28,70 @@
         <a href="contact.html">Contact</a>
     </nav>
 
-    <main>
+    <main class="container my-4 p-4">
 
-        <h2 class="titre-section">Nos nouvelles collections</h2>
+        <h2 class="text-center mb-4">Nos nouvelles collections</h2>
 
-        <section class="liste-produits">
+        <section class="row g-4">
 
-            <article class="carte-produit">
-                <h3>Harry Potter à l'école des sorciers</h3>
-                <img src="images/produit1.JPEG"
-                alt="Harry Potter à l'école des sorciers">
-                <p>
-                    Un roman fantastique qui raconte
-                    les aventures d'un jeune sorcier
-                    dans un monde magique.
-                </p>
-                <p><strong>Prix : 35 DT</strong></p>
-                <a href="contact.html">Commander</a>
+            <article class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm p-3 text-center">
+                    <img src="images/produit1.JPEG" alt="Harry Potter à l'école des sorciers" class="img-fluid rounded">
+                    <div class="card-body">
+                        <h3 class="card-title">Harry Potter à l'école des sorciers</h3>
+                        <p class="card-text">
+                            Un roman fantastique qui raconte
+                            les aventures d'un jeune sorcier
+                            dans un monde magique.
+                        </p>
+                        <p><strong>Prix : 35 DT</strong></p>
+                        <a href="contact.html" class="btn btn-primary">Commander</a>
+                    </div>
+                </div>
             </article>
 
-            <article class="carte-produit">
-                <h3>L'Alchimiste</h3>
-                <img src="images/produit2.JPEG"
-                alt="Couverture du livre L'Alchimiste">
-                <p>
-                    Un roman inspirant qui raconte
-                    le voyage d'un jeune berger
-                    à la recherche de son rêve.
-                </p>
-                <p><strong>Prix : 28 DT</strong></p>
-                <a href="contact.html">Commander</a>
+            <article class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm p-3 text-center">
+                    <img src="images/produit2.JPEG" alt="Couverture du livre L'Alchimiste" class="img-fluid rounded">
+                    <div class="card-body">
+                        <h3 class="card-title">L'Alchimiste</h3>
+                        <p class="card-text">
+                            Un roman inspirant qui raconte
+                            le voyage d'un jeune berger
+                            à la recherche de son rêve.
+                        </p>
+                        <p><strong>Prix : 28 DT</strong></p>
+                        <a href="contact.html" class="btn btn-primary">Commander</a>
+                    </div>
+                </div>
             </article>
 
-            <article class="carte-produit">
-                <h3>La Boîte à merveilles</h3>
-                <img src="images/produit3.JPEG"
-                alt="Couverture de La Boîte à merveilles">
-                <p>
-                    Un roman autobiographique qui
-                    présente les souvenirs d'enfance
-                    et la vie traditionnelle marocaine.
-                </p>
-                <p><strong>Prix : 22 DT</strong></p>
-                <a href="contact.html">Commander</a>
+            <article class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm p-3 text-center">
+                    <img src="images/produit3.JPEG" alt="Couverture de La Boîte à merveilles" class="img-fluid rounded">
+                    <div class="card-body">
+                        <h3 class="card-title">La Boîte à merveilles</h3>
+                        <p class="card-text">
+                            Un roman autobiographique qui
+                            présente les souvenirs d'enfance
+                            et la vie traditionnelle marocaine.
+                        </p>
+                        <p><strong>Prix : 22 DT</strong></p>
+                        <a href="contact.html" class="btn btn-primary">Commander</a>
+                    </div>
+                </div>
             </article>
 
         </section>
 
     </main>
 
-    <footer>
+    <footer class="text-center p-3">
         <p>&copy; 2026 Ma bibliothèque - Tous droits réservés</p>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
-
+```

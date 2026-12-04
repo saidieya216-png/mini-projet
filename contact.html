@@ -1,11 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Contact</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
     <script src="validation.Js" defer></script>
@@ -13,201 +15,234 @@
 
 <body class="contact-page">
 
-    <header>
+    <header class="text-center p-4">
         <h1>Contactez-nous / Inscrivez-vous</h1>
     </header>
 
-    <nav>
+    <nav class="d-flex flex-wrap justify-content-center gap-3 p-3">
         <a href="index.html">Accueil</a>
         <a href="livres.html">Livres</a>
         <a href="categories.html">Catégories</a>
+        <a href="Auteurs.html">Auteurs</a>
         <a href="produits.html">Nouveautés</a>
         <a href="contact.html">Contact</a>
     </nav>
 
-    <main>
+    <main class="container my-4">
 
         <form id="formContact" action="#" method="post"
               enctype="multipart/form-data" novalidate>
 
-            <fieldset>
-                <legend>1 - Vos coordonnées</legend>
+            <fieldset class="border rounded p-4 mb-4">
 
-                <label for="nom">Nom :</label>
-                <input type="text" id="nom" name="nom"
-                       maxlength="50" placeholder="Votre nom">
-                <br><br>
+                <legend class="float-none w-auto px-2">1 - Vos coordonnées</legend>
 
-                <label for="prenom">Prénom :</label>
-                <input type="text" id="prenom" name="prenom"
-                       maxlength="50" placeholder="Votre prénom">
-                <br><br>
+                <div class="mb-3">
+                    <label for="nom" class="form-label">Nom :</label>
+                    <input type="text" class="form-control" id="nom" name="nom"
+                           maxlength="50" placeholder="Votre nom">
+                </div>
 
-                <label for="date">Date de naissance :</label>
-                <input type="date" id="date" name="date">
-                <br><br>
+                <div class="mb-3">
+                    <label for="prenom" class="form-label">Prénom :</label>
+                    <input type="text" class="form-control" id="prenom" name="prenom"
+                           maxlength="50" placeholder="Votre prénom">
+                </div>
 
-                <label for="email">Adresse email :</label>
-                <input type="email" id="email" name="email"
-                       placeholder="exemple@email.com">
-                <br><br>
+                <div class="mb-3">
+                    <label for="date" class="form-label">Date de naissance :</label>
+                    <input type="date" class="form-control" id="date" name="date">
+                </div>
 
-                <label for="site">Site web :</label>
-                <input type="url" id="site" name="site"
-                       value="http://www."
-                       placeholder="https://monsite.com">
-                <br><br>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Adresse email :</label>
+                    <input type="email" class="form-control" id="email" name="email"
+                           placeholder="exemple@email.com">
+                </div>
 
-                <label for="password">Code secret :</label>
-                <input type="password" id="password" name="password"
-                       minlength="6" maxlength="20">
-                <br><br>
+                <div class="mb-3">
+                    <label for="site" class="form-label">Site web :</label>
+                    <input type="url" class="form-control" id="site" name="site"
+                           value="http://www." placeholder="https://monsite.com">
+                </div>
 
-                Genre :
+                <div class="mb-3">
+                    <label for="password" class="form-label">Code secret :</label>
+                    <input type="password" class="form-control" id="password" name="password"
+                           minlength="6" maxlength="20">
+                </div>
 
-                <input type="radio" id="homme" name="genre"
-                       value="Homme">
-                <label for="homme">Homme</label>
+                <div class="mb-3">
+                    <label class="form-label">Genre :</label>
+                    <div>
+                        <div class="form-check form-check-inline">
+                            <input type="radio" class="form-check-input" id="homme"
+                                   name="genre" value="Homme">
+                            <label for="homme" class="form-check-label">Homme</label>
+                        </div>
 
-                <input type="radio" id="femme" name="genre"
-                       value="Femme">
-                <label for="femme">Femme</label>
+                        <div class="form-check form-check-inline">
+                            <input type="radio" class="form-check-input" id="femme"
+                                   name="genre" value="Femme">
+                            <label for="femme" class="form-check-label">Femme</label>
+                        </div>
+                    </div>
+                </div>
 
-                <br><br>
-
-                <label for="pays">Pays :</label>
-
-                <select id="pays" name="pays">
-                    <option value="">-- Choisir un pays --</option>
-                    <option value="Tunisie">Tunisie</option>
-                    <option value="France">France</option>
-                    <option value="Algérie">Algérie</option>
-                    <option value="Maroc">Maroc</option>
-                    <option value="Autre">Autre</option>
-                </select>
-
-            </fieldset>
-
-            <br>
-
-            <fieldset>
-                <legend>2 - Informations complémentaires</legend>
-
-                <label for="telephone">Téléphone :</label>
-                <input type="tel" id="telephone" name="telephone"
-                       placeholder="12345678">
-                <br><br>
-
-                <label for="adresse">Adresse postale :</label>
-                <input type="text" id="adresse" name="adresse"
-                       placeholder="Votre adresse">
-                <br><br>
-
-                <label for="code">Code postal :</label>
-                <input type="text" id="code" name="code"
-                       value="1000" maxlength="4">
-                <br><br>
-
-                <label for="semestre">Semestre :</label>
-                <select id="semestre" name="semestre">
-                    <option>S1</option>
-                    <option>S2</option>
-                    <option>S3</option>
-                    <option>S4</option>
-                </select>
-
-                <br><br>
-
-                <label for="region">Région préférée :</label>
-                <select id="region" name="region">
-                    <option>Tunis</option>
-                    <option>Sousse</option>
-                    <option>Sfax</option>
-                    <option>Djerba</option>
-                    <option>Tozeur</option>
-                </select>
+                <div class="mb-3">
+                    <label for="pays" class="form-label">Pays :</label>
+                    <select class="form-select" id="pays" name="pays">
+                        <option value="">-- Choisir un pays --</option>
+                        <option value="Tunisie">Tunisie</option>
+                        <option value="France">France</option>
+                        <option value="Algérie">Algérie</option>
+                        <option value="Maroc">Maroc</option>
+                        <option value="Autre">Autre</option>
+                    </select>
+                </div>
 
             </fieldset>
 
-            <br>
+            <fieldset class="border rounded p-4 mb-4">
 
-            <fieldset>
-                <legend>3 - Goûts et centres d'intérêt</legend>
+                <legend class="float-none w-auto px-2">2 - Informations complémentaires</legend>
 
-                Centres d'intérêt :
-                <br>
+                <div class="mb-3">
+                    <label for="telephone" class="form-label">Téléphone :</label>
+                    <input type="tel" class="form-control" id="telephone" name="telephone"
+                           placeholder="12345678">
+                </div>
 
-                <input type="checkbox" id="culture"
-                       name="interet" value="Culture">
-                <label for="culture">Culture</label>
+                <div class="mb-3">
+                    <label for="adresse" class="form-label">Adresse postale :</label>
+                    <input type="text" class="form-control" id="adresse" name="adresse"
+                           placeholder="Votre adresse">
+                </div>
 
-                <input type="checkbox" id="gastronomie"
-                       name="interet" value="Gastronomie">
-                <label for="gastronomie">Gastronomie</label>
+                <div class="mb-3">
+                    <label for="code" class="form-label">Code postal :</label>
+                    <input type="text" class="form-control" id="code" name="code"
+                           value="1000" maxlength="4">
+                </div>
 
-                <input type="checkbox" id="plage"
-                       name="interet" value="Plage">
-                <label for="plage">Plage</label>
+                <div class="mb-3">
+                    <label for="semestre" class="form-label">Semestre :</label>
+                    <select class="form-select" id="semestre" name="semestre">
+                        <option>S1</option>
+                        <option>S2</option>
+                        <option>S3</option>
+                        <option>S4</option>
+                    </select>
+                </div>
 
-                <input type="checkbox" id="desert"
-                       name="interet" value="Désert">
-                <label for="desert">Désert</label>
-
-                <input type="checkbox" id="histoire"
-                       name="interet" value="Histoire">
-                <label for="histoire">Histoire</label>
-
-                <br><br>
-
-                <label for="niveau">Niveau en HTML :</label>
-                <input type="range" id="niveau" name="niveau"
-                       min="0" max="100" step="10">
-                <br><br>
-
-                <label for="note">Note de satisfaction :</label>
-                <input type="number" id="note" name="note"
-                       min="1" max="10" step="1">
-                <br><br>
-
-                <label for="message">Message / Commentaire :</label>
-                <br>
-
-                <textarea id="message" name="message"
-                          rows="5" cols="40" maxlength="300"
-                          placeholder="Écrivez votre message ici"></textarea>
+                <div class="mb-3">
+                    <label for="region" class="form-label">Région préférée :</label>
+                    <select class="form-select" id="region" name="region">
+                        <option>Tunis</option>
+                        <option>Sousse</option>
+                        <option>Sfax</option>
+                        <option>Djerba</option>
+                        <option>Tozeur</option>
+                    </select>
+                </div>
 
             </fieldset>
 
-            <br>
+            <fieldset class="border rounded p-4 mb-4">
 
-            <fieldset>
-                <legend>4 - Photo</legend>
+                <legend class="float-none w-auto px-2">3 - Goûts et centres d'intérêt</legend>
 
-                <label for="photo">Photo de profil :</label>
-                <input type="file" id="photo" name="photo"
-                       accept="image/*">
+                <div class="mb-3">
+                    <label class="form-label">Centres d'intérêt :</label>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" id="culture"
+                                   name="interet" value="Culture">
+                            <label for="culture" class="form-check-label">Culture</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" id="gastronomie"
+                                   name="interet" value="Gastronomie">
+                            <label for="gastronomie" class="form-check-label">Gastronomie</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" id="plage"
+                                   name="interet" value="Plage">
+                            <label for="plage" class="form-check-label">Plage</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" id="desert"
+                                   name="interet" value="Désert">
+                            <label for="desert" class="form-check-label">Désert</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" id="histoire"
+                                   name="interet" value="Histoire">
+                            <label for="histoire" class="form-check-label">Histoire</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="niveau" class="form-label">Niveau en HTML :</label>
+                    <input type="range" class="form-range" id="niveau" name="niveau"
+                           min="0" max="100" step="10">
+                </div>
+
+                <div class="mb-3">
+                    <label for="note" class="form-label">Note de satisfaction :</label>
+                    <input type="number" class="form-control" id="note" name="note"
+                           min="1" max="10" step="1">
+                </div>
+
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message / Commentaire :</label>
+                    <textarea class="form-control" id="message" name="message"
+                              rows="5" maxlength="300"
+                              placeholder="Écrivez votre message ici"></textarea>
+                </div>
 
             </fieldset>
 
-            <br>
+            <fieldset class="border rounded p-4 mb-4">
+
+                <legend class="float-none w-auto px-2">4 - Photo</legend>
+
+                <div class="mb-3">
+                    <label for="photo" class="form-label">Photo de profil :</label>
+                    <input type="file" class="form-control" id="photo" name="photo"
+                           accept="image/*">
+                </div>
+
+            </fieldset>
 
             <p id="messageValidation" aria-live="polite"></p>
 
-            <input type="submit" value="Envoyer">
-            <input type="reset" value="Effacer">
-           
+            <div class="d-flex flex-wrap gap-3">
+                <input type="submit" class="btn btn-primary" value="Envoyer">
+                <input type="reset" class="btn btn-secondary" value="Effacer">
+            </div>
+
         </form>
 
-        <br>
-
-        <a href="index.html">Retour à l'accueil</a>
+        <div class="my-4">
+            <a href="index.html" class="btn btn-outline-primary">Retour à l'accueil</a>
+        </div>
 
     </main>
 
-    <footer>
+    <footer class="text-center p-3">
         <p>Ma bibliothèque - Tous droits réservés</p>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
+```
     

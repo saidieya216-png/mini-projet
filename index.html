@@ -4,124 +4,121 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <title>Ma bibliothèque - Accueil</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+   
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Bienvenue dans notre bibliothèque</h1>
+
+    <header class="text-center p-4">
+        <h1 class="mb-3">Bienvenue dans notre bibliothèque</h1>
         <p>Un espace dédié à la lecture, à la culture et au savoir</p>
     </header>
 
     
-    <nav>
-        <a href="index.html">Accueil</a> |
-        <a href="livres.html">Livres</a> |
-        <a href="categories.html">Catégories</a> |
-        <a href="Auteurs.html">Auteurs</a> |
-        <a href="produits.html">Nouveautés</a> |
+    <nav class="d-flex flex-wrap justify-content-center gap-3 p-3">
+        <a href="index.html">Accueil</a>
+        <a href="livres.html">Livres</a>
+        <a href="categories.html">Catégories</a>
+        <a href="Auteurs.html">Auteurs</a>
+        <a href="produits.html">Nouveautés</a>
         <a href="contact.html">Contact</a>
     </nav>
 
-    <main>
+  
+    <main class="container my-4 p-4">
 
-       
-        <section class="presentation">
-            <h2>Découvrez notre bibliothèque</h2>
+      
+        <section class="presentation mb-4">
+            <h2 class="text-center mb-3">Découvrez notre bibliothèque</h2>
 
             <p>
-                Bienvenue dans notre bibliothèque en ligne !
-                Explorez un univers riche en histoires,
-                en connaissances et en découvertes.
-                Découvrez nos livres, leurs auteurs
-                et leurs différentes catégories.
+                Bienvenue dans notre bibliothèque en ligne.
+                Découvrez un espace dédié à la lecture,
+                à la culture et au savoir.
             </p>
 
-            <div class="images-bibliotheque">
-                <img src="images/biblothéque.jpg"
-                alt="Notre bibliothèque en ligne">
+            <div class="images-bibliotheque d-flex flex-wrap justify-content-center gap-3">
+                <img src="images/biblothéque.jpg" alt="Notre bibliothèque en ligne">
+                <img src="images/biblothéque1.jpg" alt="Espace de lecture">
+                <img src="images/biblothéque2.jpg" alt="Collection de livres">
+            </div>
+        </section>
 
-                <img src="images/biblothéque1.jpg"
-                alt="Espace de lecture">
+       
+        <section class="objectif mb-4">
+            <h2 class="text-center mb-3">Notre objectif</h2>
 
-                <img src="images/biblothéque2.jpg"
-                alt="Collection de livres">
+            <p>
+                Notre objectif est de faciliter l'accès aux livres
+                et d'encourager les visiteurs à découvrir
+                de nouvelles connaissances.
+            </p>
+        </section>
+
+     
+        <section class="services mb-4">
+            <h2 class="text-center mb-3">Nos services</h2>
+
+            <p>
+                Nous proposons plusieurs services pour accompagner
+                nos lecteurs dans leur découverte.
+            </p>
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover text-center">
+                    <caption>Les services de notre bibliothèque</caption>
+
+                    <tr>
+                        <th colspan="3">Services disponibles</th>
+                    </tr>
+
+                    <tr>
+                        <th>Service</th>
+                        <th>Description</th>
+                        <th>Horaire</th>
+                    </tr>
+
+                    <tr>
+                        <td rowspan="2">Consultation</td>
+                        <td>Espace calme pour lire</td>
+                        <td>08:00 - 18:00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Consulter notre collection</td>
+                        <td>08:00 - 18:00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Emprunt</td>
+                        <td>Emprunter des livres</td>
+                        <td>09:00 - 17:00</td>
+                    </tr>
+
+                    <tr>
+                        <td>Découverte</td>
+                        <td>Découvrir les nouveautés</td>
+                        <td>08:00 - 18:00</td>
+                    </tr>
+                </table>
             </div>
         </section>
 
       
-        <section class="objectif">
-            <h2>Notre objectif</h2>
+        <section class="contact-accueil mb-4">
+            <h2 class="text-center mb-3">Restons en contact</h2>
 
             <p>
-                Notre objectif est de faciliter la découverte
-                et la consultation de différents livres,
-                d'encourager la lecture et de rendre
-                la culture accessible à tous.
-            </p>
-        </section>
-
-      
-        <section class="services">
-
-            <h2>Nos services</h2>
-
-            <p>
-                Notre bibliothèque propose plusieurs services
-                pour répondre aux besoins des lecteurs.
-            </p>
-
-            <table>
-
-                <caption>Les services de notre bibliothèque</caption>
-
-                <tr>
-                    <th colspan="3">Services disponibles</th>
-                </tr>
-
-                <tr>
-                    <th>Service</th>
-                    <th>Description</th>
-                    <th>Horaire</th>
-                </tr>
-
-                <tr>
-                    <td rowspan="2">Consultation</td>
-                    <td>Espace calme pour lire</td>
-                    <td>08:00 - 18:00</td>
-                </tr>
-
-                <tr>
-                    <td>Consulter notre collection</td>
-                    <td>08:00 - 18:00</td>
-                </tr>
-
-                <tr>
-                    <td>Emprunt</td>
-                    <td>Emprunter des livres</td>
-                    <td>09:00 - 17:00</td>
-                </tr>
-
-                <tr>
-                    <td>Découverte</td>
-                    <td>Découvrir les nouveautés</td>
-                    <td>08:00 - 18:00</td>
-                </tr>
-
-            </table>
-
-        </section>
-
-        
-        <section class="contact-accueil">
-
-            <h2>Restons en contact</h2>
-
-            <p>
-                Vous avez une question ou souhaitez obtenir
-                plus d'informations ? Contactez-nous !
+                Pour toute information supplémentaire,
+                n'hésitez pas à nous contacter.
             </p>
 
             <p>
@@ -137,17 +134,21 @@
             </p>
 
             <p>
-                <a href="contact.html">Visiter notre page Contact</a>
+                <a href="contact.html">
+                    Visiter notre page Contact
+                </a>
             </p>
-
         </section>
 
     </main>
->
-    <footer>
+
+
+    <footer class="text-center p-3">
         <p>&copy; 2026 Ma bibliothèque - Tous droits réservés</p>
         <p>Lire, découvrir et partager.</p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

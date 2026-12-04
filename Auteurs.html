@@ -4,30 +4,32 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ma bibliothèque - Auteurs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Les auteurs de notre bibliothèque</h1>
+    <header class="text-center p-4">
+        <h1 class="mb-3">Les auteurs de notre bibliothèque</h1>
         <p>Découvrez les écrivains les plus célèbres</p>
     </header>
 
-    <nav>
-        <a href="index.html">Accueil</a> |
-        <a href="livres.html">Livres</a> |
-        <a href="categories.html">Catégories</a> |
-        <a href="Auteurs.html">Auteurs</a> |
-        <a href="produits.html">Nouveautés</a> |
+    <nav class="d-flex flex-wrap justify-content-center gap-3 p-3">
+        <a href="index.html">Accueil</a>
+        <a href="livres.html">Livres</a>
+        <a href="categories.html">Catégories</a>
+        <a href="Auteurs.html">Auteurs</a>
+        <a href="produits.html">Nouveautés</a>
         <a href="contact.html">Contact</a>
     </nav>
 
-    <main>
+    <main class="container my-4 p-4">
 
-        <section>
-            <h2>Quelques grands auteurs</h2>
+        <section class="mb-4 text-center">
+            <h2 class="mb-3">Quelques grands auteurs</h2>
 
             <p>
                 Notre bibliothèque rassemble des écrivains
@@ -36,77 +38,102 @@
             </p>
         </section>
 
-        <section>
+        <section class="row g-4">
 
-            <article>
-                <h3>1. Victor Hugo</h3>
-                <p>
-                    Victor Hugo est un célèbre écrivain
-                    et poète français du XIXe siècle.
-                </p>
-                <p><strong>Œuvres célèbres :</strong> Les Misérables, Notre-Dame de Paris.</p>
-                <img src="images/auteur1.jpg" alt="Portrait de Victor Hugo" class="centre">
+            <article class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm p-3 text-center">
+                    <img src="images/auteur1.jpg" alt="Portrait de Victor Hugo" class="img-fluid rounded">
+                    <div class="card-body">
+                        <h3 class="card-title">1. Victor Hugo</h3>
+                        <p class="card-text">
+                            Victor Hugo est un célèbre écrivain
+                            et poète français du XIXe siècle.
+                        </p>
+                        <p><strong>Œuvres célèbres :</strong> Les Misérables, Notre-Dame de Paris.</p>
+                    </div>
+                </div>
             </article>
 
-            <article>
-                <h3>2. Albert Camus</h3>
-                <p>
-                    Albert Camus est un écrivain, philosophe
-                    et journaliste français.
-                </p>
-                <p><strong>Œuvres célèbres :</strong> L'Étranger, La Peste.</p>
-                <img src="images/auteur2.jpg" alt="Portrait d'Albert Camus" class="centre">
+            <article class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm p-3 text-center">
+                    <img src="images/auteur2.jpg" alt="Portrait d'Albert Camus" class="img-fluid rounded">
+                    <div class="card-body">
+                        <h3 class="card-title">2. Albert Camus</h3>
+                        <p class="card-text">
+                            Albert Camus est un écrivain, philosophe
+                            et journaliste français.
+                        </p>
+                        <p><strong>Œuvres célèbres :</strong> L'Étranger, La Peste.</p>
+                    </div>
+                </div>
             </article>
 
-            <article>
-                <h3>3. Antoine de Saint-Exupéry</h3>
-                <p>
-                    Antoine de Saint-Exupéry est un écrivain
-                    et aviateur français.
-                </p>
-                <p><strong>Œuvres célèbres :</strong> Le Petit Prince, Vol de nuit.</p>
-                <img src="images/auteur3.jpg" alt="Portrait d'Antoine de Saint-Exupéry" class="centre">
+            <article class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm p-3 text-center">
+                    <img src="images/auteur3.jpg" alt="Portrait d'Antoine de Saint-Exupéry" class="img-fluid rounded">
+                    <div class="card-body">
+                        <h3 class="card-title">3. Antoine de Saint-Exupéry</h3>
+                        <p class="card-text">
+                            Antoine de Saint-Exupéry est un écrivain
+                            et aviateur français.
+                        </p>
+                        <p><strong>Œuvres célèbres :</strong> Le Petit Prince, Vol de nuit.</p>
+                    </div>
+                </div>
             </article>
 
-            <article>
-                <h3>4. Molière</h3>
-                <p>
-                    Molière est un grand dramaturge français,
-                    connu pour ses comédies.
-                </p>
-                <p><strong>Œuvres célèbres :</strong> Le Malade imaginaire, L'Avare.</p>
-                <img src="images/auteur4.JPEG" alt="Portrait de Molière" class="centre">
+            <article class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm p-3 text-center">
+                    <img src="images/auteur4.JPEG" alt="Portrait de Molière" class="img-fluid rounded">
+                    <div class="card-body">
+                        <h3 class="card-title">4. Molière</h3>
+                        <p class="card-text">
+                            Molière est un grand dramaturge français,
+                            connu pour ses comédies.
+                        </p>
+                        <p><strong>Œuvres célèbres :</strong> Le Malade imaginaire, L'Avare.</p>
+                    </div>
+                </div>
             </article>
 
-            <article>
-                <h3>5. Jules Verne</h3>
-                <p>
-                    Jules Verne est un écrivain français
-                    célèbre pour ses romans d'aventure et de science-fiction.
-                </p>
-                <p><strong>Œuvres célèbres :</strong> Vingt mille lieues sous les mers, Le Tour du monde en quatre-vingts jours.</p>
-                <img src="images/auteur5.JPEG" alt="Portrait de Jules Verne" class="centre">
+            <article class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm p-3 text-center">
+                    <img src="images/auteur5.JPEG" alt="Portrait de Jules Verne" class="img-fluid rounded">
+                    <div class="card-body">
+                        <h3 class="card-title">5. Jules Verne</h3>
+                        <p class="card-text">
+                            Jules Verne est un écrivain français
+                            célèbre pour ses romans d'aventure et de science-fiction.
+                        </p>
+                        <p><strong>Œuvres célèbres :</strong> Vingt mille lieues sous les mers, Le Tour du monde en quatre-vingts jours.</p>
+                    </div>
+                </div>
             </article>
 
-            <article>
-                <h3>6. William Shakespeare</h3>
-                <p>
-                    William Shakespeare est un dramaturge
-                    et poète anglais très célèbre.
-                </p>
-                <p><strong>Œuvres célèbres :</strong> Hamlet, Roméo et Juliette.</p>
-                <img src="images/auteur6.JPEG" alt="Portrait de William Shakespeare" class="centre">
+            <article class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm p-3 text-center">
+                    <img src="images/auteur6.JPEG" alt="Portrait de William Shakespeare" class="img-fluid rounded">
+                    <div class="card-body">
+                        <h3 class="card-title">6. William Shakespeare</h3>
+                        <p class="card-text">
+                            William Shakespeare est un dramaturge
+                            et poète anglais très célèbre.
+                        </p>
+                        <p><strong>Œuvres célèbres :</strong> Hamlet, Roméo et Juliette.</p>
+                    </div>
+                </div>
             </article>
 
         </section>
 
     </main>
 
-    <footer>
+    <footer class="text-center p-3">
         <p>&copy; 2026 Ma bibliothèque - Tous droits réservés</p>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
-
-    
+```    
